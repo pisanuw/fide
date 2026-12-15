@@ -19,3 +19,7 @@
 2026-11-14 [decision] US Chess ids from the 160 US Chess top-100 lists (owner authorized despite robots.txt Disallow), matched to FIDE by name + federation + sex + age-list birth year.
 2026-11-14 [code] uschess_id field (null if unknown), digit search over FIDE and US Chess ids, /api/players/uschess/<id>, scripts/uschess_top100.py, data/uschess_fide.tsv.
 2026-11-14 [code] Full fetch: 160 lists, 3633 US Chess players, 2068 matched (1797 exact name, 271 name subset e.g. middle names); 19 ambiguous, 45 no fit, 2 dropped. Memory unchanged.
+
+2026-12-15 [code] UI: Born column (birth year from the existing birthday field, blank when unknown). API unchanged.
+
+2026-12-15 [note] players/202612 committed manually: FIDE file dated 2026-12-14, after the 3rd/8th scheduled runs. Schedule left as is (owner decision).
